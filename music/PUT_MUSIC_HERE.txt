@@ -1,0 +1,16 @@
+Background music for Clipper.
+
+Put tracks (MP3, WAV, M4A, OGG or FLAC) in the mood folders:
+  motivational, emotional, upbeat, lofi, phonk, suspense, funny, tech, epic
+
+The AI tags every clip with one of these moods and Clipper picks a track from
+the matching folder (rotating so clips don't repeat). Tracks loose in this
+folder, or moods with no folder, fall back to any track.
+
+The tracks that came with your setup are from Pixabay (free licence, no
+attribution needed) and are not registered with YouTube Content ID.
+If you add your own, use music you're allowed to use, or your clips can get
+copyright claims. YouTube Audio Library (YouTube Studio > Audio library) is a
+good free source for YouTube.
+
+No files = no music. To skip music for one run, add --no-music.

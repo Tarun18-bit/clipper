@@ -1,0 +1,10 @@
+.venv/
+work/
+models/
+.env
+token.json
+client_secret.json
+__pycache__/
+.gemini_model
+instagram.json
+instagram_log.txt
